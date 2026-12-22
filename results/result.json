@@ -1,0 +1,16 @@
+{
+ "name": "repr_graphmae",
+ "group": "REPR",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "probe not above random-init network",
+ "metric": "probe top1",
+ "value": 0.7877,
+ "chance": 0.7936,
+ "first10_loss": 0.09119,
+ "last10_loss": 0.03622,
+ "gpu_h": 0.019,
+ "gpu": "0",
+ "date": "2026-12-14 09:56",
+ "notes": "steps 1500; chance = probe on the random-init network; probe on the 64-d PCA input features 0.698"
+}
